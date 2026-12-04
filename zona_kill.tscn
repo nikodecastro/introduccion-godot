@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://b6jd63g658d5e"]
+
+[ext_resource type="Script" uid="uid://dnkadwrt5kfmx" path="res://Scripts/zona_kill.gd" id="1_xwrt6"]
+
+[node name="ZonaKill" type="Area2D" unique_id=353762613]
+script = ExtResource("1_xwrt6")
+
+[node name="Timer" type="Timer" parent="." unique_id=1964890973]
+wait_time = 0.6
+one_shot = true
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
